@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1674369593 source:c:\users\ziyarati\desktop\uni project\main.cpp
+	<iostream>
+	<ctime>
+	<windows.h>
+
